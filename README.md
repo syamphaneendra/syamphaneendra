@@ -11,8 +11,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/syamphaneendra-kalluri-13b0281b)
 [![Medium](https://img.shields.io/badge/Medium-Articles-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@syamphaneendrak)
-[![Location](https://img.shields.io/badge/Milton_Keynes-UK-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
-![Profile views](https://komarev.com/ghpvc/?username=syamphaneendra&label=Profile+views&color=2c5364&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/syamphaneendra?style=for-the-badge&logo=github&color=2c5364)
 
 </div>
 
@@ -24,8 +23,8 @@ I'm a **Technical Manager and Engineering Lead** with **15+ years** in enterpris
 
 - 🏗️ I architect **scalable automation frameworks** and set engineering and testability standards across distributed Agile teams, onshore and offshore.
 - 🚀 I lead **CI/CD and DevOps adoption**, so teams get fast, reliable feedback on every change.
-- 🤝 I combine hands-on depth (Java, Spring, Selenium, Cypress, WebdriverIO, REST APIs) with people leadership: mentoring, technical interviewing, and working with senior stakeholders and architects.
-- 🤖 I'm extending into **AI-assisted engineering**: GitHub Copilot, GenAI, MCP, agentic AI and Kiro, to raise productivity and quality at scale.
+- 🤝 I combine hands-on depth (Java, Spring, Selenium, Cypress, WebdriverIO, Playwright, REST APIs) with people leadership: mentoring, technical interviewing, and working with senior stakeholders and architects.
+- 🤖 I'm extending into **AI-assisted engineering**: Claude, GitHub Copilot, GenAI, MCP, agentic AI and Kiro, to raise productivity and quality at scale.
 
 > 💡 *My focus: quality is an engineering discipline, built into delivery rather than checked at the end.*
 
@@ -41,15 +40,30 @@ I'm a **Technical Manager and Engineering Lead** with **15+ years** in enterpris
 
 **Test automation**
 
-<img src="https://skillicons.dev/icons?i=selenium,cypress,playwright,jest,postman,cucumber,appium&perline=7" alt="Test automation" />
+<img src="https://skillicons.dev/icons?i=selenium,cypress,playwright,jest,postman&perline=5" alt="Test automation" />
+<br/>
+![WebdriverIO](https://img.shields.io/badge/WebdriverIO-EA5906?style=for-the-badge&logo=webdriverio&logoColor=white)
+![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white)
+![Appium](https://img.shields.io/badge/Appium-7D55C7?style=for-the-badge&logo=appium&logoColor=white)
+![REST Assured](https://img.shields.io/badge/REST_Assured-API-6DB33F?style=for-the-badge)
 
 **DevOps, cloud and tooling**
 
-<img src="https://skillicons.dev/icons?i=gitlab,github,githubactions,jenkins,docker,maven,git,jira,confluence&perline=9" alt="DevOps" />
+<img src="https://skillicons.dev/icons?i=gitlab,github,githubactions,jenkins,docker,maven,git&perline=7" alt="DevOps" />
+<br/>
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
+![BrowserStack](https://img.shields.io/badge/BrowserStack-FF6C37?style=for-the-badge&logo=browserstack&logoColor=white)
 
-**Data and AI**
+**AI and data**
 
-<img src="https://skillicons.dev/icons?i=databricks,react,flutter&perline=3" alt="Data and mobile" />
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-181717?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-6E56CF?style=for-the-badge)
+![Kiro](https://img.shields.io/badge/Kiro-790ECB?style=for-the-badge)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+<br/>
+<img src="https://skillicons.dev/icons?i=react,flutter&perline=2" alt="Mobile apps tested" />
 
 </div>
 
@@ -61,7 +75,7 @@ I'm a **Technical Manager and Engineering Lead** with **15+ years** in enterpris
 | Area | What I work with |
 |---|---|
 | **Engineering** | Java · Spring · Spring Boot · Hibernate · JavaScript · TypeScript · SQL · REST APIs · Microservices · Python (learning) |
-| **Web and front-end automation** | Selenium · Cypress · WebdriverIO · Playwright (building depth) |
+| **Web and front-end automation** | Selenium · Cypress · WebdriverIO · Playwright |
 | **Mobile automation** | Appium · Maestro |
 | **API and contract testing** | REST Assured · Postman · PACT (consumer-driven contracts) |
 | **Frameworks and runners** | JUnit · TestNG · Cucumber / BDD · Jest (building depth) |
@@ -70,7 +84,7 @@ I'm a **Technical Manager and Engineering Lead** with **15+ years** in enterpris
 | **Device clouds** | BrowserStack · Perfecto · Sauce Labs · HeadSpin |
 | **Work management** | JIRA · Xray · Confluence |
 | **DevOps and CI/CD** | Jenkins · GitLab CI/CD · GitHub Actions · Docker · Maven · Git |
-| **AI and emerging tech** | GitHub Copilot · GenAI · Agentic AI · Model Context Protocol (MCP) · Playwright MCP · Amazon Q · Kiro · AI-assisted test generation for React Native and Flutter |
+| **AI and emerging tech** | Claude · GitHub Copilot · GenAI · Agentic AI · Model Context Protocol (MCP) · Playwright MCP · Amazon Q · Kiro · AI-assisted test generation for React Native and Flutter |
 | **Data and analytics** | Databricks · SQL |
 | **Leadership** | Engineering and test strategy · Testability standards · SDLC · Technical governance · Line management · Mentoring and coaching · Technical interviewing · Stakeholder management · Tool evaluation · Practice development · Automation roadmap ownership |
 
@@ -128,8 +142,10 @@ Two of my projects are listed on the **[official WebdriverIO boilerplates page](
 
 <div align="center">
 
-[![webdriverio9-boilerplate](https://github-readme-stats.vercel.app/api/pin/?username=syamphaneendra&repo=webdriverio9-boilerplate&theme=tokyonight&hide_border=true)](https://github.com/syamphaneendra/webdriverio9-boilerplate)
-[![webdriverio-web-mobile-boilerplate](https://github-readme-stats.vercel.app/api/pin/?username=syamphaneendra&repo=webdriverio-web-mobile-boilerplate&theme=tokyonight&hide_border=true)](https://github.com/syamphaneendra/webdriverio-web-mobile-boilerplate)
+[![v9 stars](https://img.shields.io/github/stars/syamphaneendra/webdriverio9-boilerplate?style=for-the-badge&logo=github&label=v9%20stars&color=2c5364)](https://github.com/syamphaneendra/webdriverio9-boilerplate)
+[![v9 forks](https://img.shields.io/github/forks/syamphaneendra/webdriverio9-boilerplate?style=for-the-badge&logo=github&label=v9%20forks&color=2c5364)](https://github.com/syamphaneendra/webdriverio9-boilerplate/forks)
+[![v8 stars](https://img.shields.io/github/stars/syamphaneendra/webdriverio-web-mobile-boilerplate?style=for-the-badge&logo=github&label=v8%20stars&color=203a43)](https://github.com/syamphaneendra/webdriverio-web-mobile-boilerplate)
+[![v8 forks](https://img.shields.io/github/forks/syamphaneendra/webdriverio-web-mobile-boilerplate?style=for-the-badge&logo=github&label=v8%20forks&color=203a43)](https://github.com/syamphaneendra/webdriverio-web-mobile-boilerplate/forks)
 
 </div>
 
@@ -235,7 +251,6 @@ Two of my projects are listed on the **[official WebdriverIO boilerplates page](
 
 <div align="center">
 
-![Playwright](https://img.shields.io/badge/Playwright-hands--on-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-hands--on-C21325?style=flat-square&logo=jest&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-deepening-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-learning-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -248,14 +263,36 @@ Agent-led quality engineering: guardrails, review gates and quality KPIs for AI-
 
 ---
 
+## 🤖 My AI journey and aspiration
+
+AI is changing how software is built and tested, and I want to lead that change in engineering teams, not just follow it.
+
+**Where I am today**
+- Using **Claude**, **GitHub Copilot** and **Kiro** in my daily engineering work.
+- Building with the **Model Context Protocol (MCP)**, including AI agents for web testing that drive a browser through **Playwright MCP**.
+- Generating tests for React Native and Flutter apps from acceptance criteria.
+- Certified in generative AI: Google Generative AI Leader, GitHub Copilot, MCP Fundamentals and GenAI Academy.
+
+**Where I'm heading**
+- 🧭 **Agentic quality engineering:** AI agents that read requirements, design tests, run them and report results, with humans in control of the decisions that matter.
+- 🛡️ **Guardrails first:** review gates, quality KPIs and clear ownership, so AI-generated code and tests can be trusted.
+- 📚 **Teaching and scaling:** turning what I learn into shared standards, reusable tooling and coaching, so whole teams get the benefit.
+- 🔬 **Staying hands-on:** I keep building and experimenting, so my leadership is based on real use and not just theory.
+
+> 🎯 *Aspiration: help engineering teams ship faster and with higher quality by pairing strong engineering fundamentals with responsible, agent-led AI.*
+
+---
+
 ## 📊 GitHub stats
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=syamphaneendra&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syamphaneendra&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=syamphaneendra&theme=tokyonight" alt="GitHub profile details" width="48%" />
+<img src="https://streak-stats.demolab.com?user=syamphaneendra&theme=tokyonight&hide_border=true" alt="GitHub streak" width="48%" />
 
-<img src="https://streak-stats.demolab.com?user=syamphaneendra&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/4FC3F7/syamphaneendra" alt="Contribution graph" width="96%" />
 
 </div>
 
