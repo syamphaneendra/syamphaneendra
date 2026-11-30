@@ -41,7 +41,7 @@ I'm a **Technical Manager and Engineering Lead** with **15+ years** in enterpris
 **Test automation**
 
 <img src="https://skillicons.dev/icons?i=selenium,cypress,playwright,jest,postman&perline=5" alt="Test automation" />
-<br/>
+
 ![WebdriverIO](https://img.shields.io/badge/WebdriverIO-EA5906?style=for-the-badge&logo=webdriverio&logoColor=white)
 ![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white)
 ![Appium](https://img.shields.io/badge/Appium-7D55C7?style=for-the-badge&logo=appium&logoColor=white)
@@ -50,7 +50,7 @@ I'm a **Technical Manager and Engineering Lead** with **15+ years** in enterpris
 **DevOps, cloud and tooling**
 
 <img src="https://skillicons.dev/icons?i=gitlab,github,githubactions,jenkins,docker,maven,git&perline=7" alt="DevOps" />
-<br/>
+
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
 ![BrowserStack](https://img.shields.io/badge/BrowserStack-FF6C37?style=for-the-badge&logo=browserstack&logoColor=white)
@@ -62,7 +62,7 @@ I'm a **Technical Manager and Engineering Lead** with **15+ years** in enterpris
 ![MCP](https://img.shields.io/badge/MCP-6E56CF?style=for-the-badge)
 ![Kiro](https://img.shields.io/badge/Kiro-790ECB?style=for-the-badge)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-<br/>
+
 <img src="https://skillicons.dev/icons?i=react,flutter&perline=2" alt="Mobile apps tested" />
 
 </div>
